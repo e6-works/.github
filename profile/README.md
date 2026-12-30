@@ -6,7 +6,7 @@
 - **How we build.** We are hands on. We join your team, or we are your team, and we build together. We improve the process and culture along the way, and the team owns the result.
 - **Keeping pace with AI.** Cognitive debt is replacing technical debt. We use spec-driven AI, agentic pairing, and proven enterprise practices, adapted for the realities of AI. Engineers stay in command of the work.
 
-[Visit our site](https://e6consulting.netlify.app/) or [talk to us](https://e6consulting.netlify.app/contact/).
+[Visit our site](https://e6.works/) or [talk to us](https://e6.works/contact/).
 
 ## Open source
 
