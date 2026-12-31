@@ -8,26 +8,52 @@ We focus on complex enterprise systems and SDLC. See our [website](https://e6.wo
 
 We have developed several .NET components along the way that we want to share with the community.
 
-### Language and compilation
+### Projects
 
-| Project | What it does |
-|---|---|
-| [Hyperbee.XS](https://github.com/Stillpoint-Software/hyperbee.xs) | An extensible scripting language built on expression trees, for rule engines, dynamic queries, and embedded scripting |
-| [Hyperbee.Expressions](https://github.com/Stillpoint-Software/hyperbee.expressions) | Adds async and await, yield, using blocks, and loops to C# expression trees |
-| [Hyperbee.Expressions.Compiler](https://github.com/Stillpoint-Software/hyperbee.expressions.compiler) | A fast, drop-in replacement for `Expression.Compile()` |
-
-### Application building blocks
-
-| Project | What it does |
-|---|---|
-| [Hyperbee.Pipeline](https://github.com/Stillpoint-Software/hyperbee.pipeline) | Composable async pipelines with middleware, conditional flow, and early returns |
-| [Hyperbee.Templating](https://github.com/Stillpoint-Software/hyperbee.templating) | Templating and variable substitution with expressions, conditions, and loops |
-| [Hyperbee.Resources](https://github.com/Stillpoint-Software/hyperbee.resources) | A dependency injection pattern for embedded resources |
-| [Hyperbee.Collections](https://github.com/Stillpoint-Software/hyperbee.collections) | Additional collection types, including a concurrent set and an ordered dictionary |
-
-### Data
-
-| Project | What it does |
-|---|---|
-| [Hyperbee.Json](https://github.com/Stillpoint-Software/hyperbee.json) | JSONPath (RFC 9535), JSON Pointer, JSON Patch, and JSON Diff for `System.Text.Json` |
-| [Hyperbee.Migrations](https://github.com/Stillpoint-Software/hyperbee.migrations) | Database migrations for PostgreSQL, MongoDB, Aerospike, and Couchbase |
+<table>
+  <tr>
+    <th colspan="2" align="left">Language and compilation</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.xs"><b>Hyperbee.XS</b></a></td>
+    <td>An extensible scripting language built on expression trees, for rule engines, dynamic queries, and embedded scripting</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.expressions"><b>Hyperbee.Expressions</b></a></td>
+    <td>Adds async and await, yield, using blocks, and loops to C# expression trees</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.expressions.compiler"><b>Hyperbee.Expressions.Compiler</b></a></td>
+    <td>A fast, drop-in replacement for <code>Expression.Compile()</code></td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left">Application building blocks</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.pipeline"><b>Hyperbee.Pipeline</b></a></td>
+    <td>Composable async pipelines with middleware, conditional flow, and early returns</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.templating"><b>Hyperbee.Templating</b></a></td>
+    <td>Templating and variable substitution with expressions, conditions, and loops</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.resources"><b>Hyperbee.Resources</b></a></td>
+    <td>A dependency injection pattern for embedded resources</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.collections"><b>Hyperbee.Collections</b></a></td>
+    <td>Additional collection types, including a concurrent set and an ordered dictionary</td>
+  </tr>
+  <tr>
+    <th colspan="2" align="left">Data</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.json"><b>Hyperbee.Json</b></a></td>
+    <td>JSONPath (RFC 9535), JSON Pointer, JSON Patch, and JSON Diff for <code>System.Text.Json</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Stillpoint-Software/hyperbee.migrations"><b>Hyperbee.Migrations</b></a></td>
+    <td>Database migrations for PostgreSQL, MongoDB, Aerospike, and Couchbase</td>
+  </tr>
+</table>
