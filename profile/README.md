@@ -1,16 +1,11 @@
-# e6
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/e6-works/.github/main/profile/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/e6-works/.github/main/profile/banner-light.svg" alt="e6" width="100%">
+</picture>
 
-**Mission-critical platforms that move at the speed of AI.**
+We are a shop that focuses on complex enterprise systems and SDLC. See our [website](https://e6.works/) for details.
 
-- **What we build.** Systems that evolve at scale, and that your engineers stay connected to as they grow more complex. We have built for media, telecommunications, insurance, lending, clinical trials, and federal agencies.
-- **How we build.** We are hands on. We join your team, or we are your team, and we build together. We improve the process and culture along the way, and the team owns the result.
-- **Keeping pace with AI.** Cognitive debt is replacing technical debt. We use spec-driven AI, agentic pairing, and proven enterprise practices, adapted for the realities of AI. Engineers stay in command of the work.
-
-[Visit our site](https://e6.works/) or [talk to us](https://e6.works/contact/).
-
-## Open source
-
-These are some of the open source foundation components that we have built.
+We have developed several .NET components along the way that we want to share with the community.
 
 ### Language and compilation
 
