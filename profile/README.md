@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/e6-works/.github/main/profile/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/e6-works/.github/main/profile/banner-light.svg" alt="e6" width="100%">
+  <img src="https://raw.githubusercontent.com/e6-works/.github/main/profile/banner-light.svg" alt="e6: open source .NET components" width="100%">
 </picture>
 
 We are a shop that focuses on complex enterprise systems and SDLC. See our [website](https://e6.works/) for details.
